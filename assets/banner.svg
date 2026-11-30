@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-labelledby="title desc">
   <title id="title">daily-notion</title>
-  <desc id="desc">커밋과 GitHub PR, 대화 내용, PROGRESS.md를 바탕으로 중요한 작업만 골라 Notion 데일리 로그에 오늘 한 일, KPT 회고, 내일 할 일을 작성한다. 내일 할 일은 다음 날 오늘 할 일에 표시된다</desc>
+  <desc id="desc">커밋과 GitHub PR, 대화 내용, PROGRESS.md를 바탕으로 중요한 작업만 골라 Notion 일지에 오늘 한 일, KPT 회고, 내일 할 일을 작성한다. 내일 할 일은 다음 날 오늘 할 일에 표시된다</desc>
   <style>
     text { font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif; fill: #2B2F33; }
     .title { font-size: 72px; font-weight: 800; letter-spacing: -2px; }
@@ -56,7 +56,7 @@
   <path d="M780 299 L792 306 L780 313" fill="none" stroke="#B9B4A9" stroke-width="2" stroke-linejoin="round"/>
 
   <!-- Notion 로그 -->
-  <text x="806" y="206" class="cap">Notion 데일리 로그</text>
+  <text x="806" y="206" class="cap">Notion 일지</text>
   <rect x="806" y="220" width="402" height="172" rx="16" fill="#FFFFFF" stroke="#2B2F33" stroke-width="2"/>
   <text x="830" y="254" class="mono">YYYY-MM-DD · 프로젝트</text>
   <path d="M830 268 H1184" stroke="#ECE9E2" stroke-width="1.5"/>

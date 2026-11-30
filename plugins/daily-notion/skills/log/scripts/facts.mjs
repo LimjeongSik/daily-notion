@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// 데일리 로그 작성에 필요한 "사실"만 모아 JSON으로 출력한다.
+// 일지 작성에 필요한 "사실"만 모아 JSON으로 출력한다.
 //
 //   node facts.mjs [--date D | --from D --to D] [--fetch] [--no-github] [--cwd PATH]
 //       → 사실 수집. 날짜를 주지 않으면 오늘. 기간은 최대 92일.
