@@ -1,11 +1,16 @@
 {
   "name": "daily-notion",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "작업 내용을 git과 대화에서 모아 점검하고, Notion 데일리 워크스페이스에 프로젝트별 한 일·할 일·KPT 회고를 간결하게 기록",
   "author": {
     "name": "LimjeongSik",
     "url": "https://github.com/LimjeongSik"
   },
   "license": "MIT",
-  "keywords": ["notion", "daily-log", "retrospective", "todo"]
+  "keywords": [
+    "notion",
+    "daily-log",
+    "retrospective",
+    "todo"
+  ]
 }
