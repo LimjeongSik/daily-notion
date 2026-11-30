@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-labelledby="title desc">
   <title id="title">daily-notion</title>
-  <desc id="desc">커밋과 GitHub PR, 대화 내용, PROGRESS.md에서 한 일을 가져와 중요한 일만 남긴 뒤, Notion 데일리 로그에 오늘 한 일과 KPT 회고, 내일 할 일을 적는다. 내일 할 일은 다음 날 오늘 할 일 목록으로 이어진다</desc>
+  <desc id="desc">커밋과 GitHub PR, 대화 내용, PROGRESS.md를 바탕으로 중요한 작업만 골라 Notion 데일리 로그에 오늘 한 일, KPT 회고, 내일 할 일을 작성한다. 내일 할 일은 다음 날 오늘 할 일에 표시된다</desc>
   <style>
     text { font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif; fill: #2B2F33; }
     .title { font-size: 72px; font-weight: 800; letter-spacing: -2px; }
@@ -16,10 +16,10 @@
   <rect width="1280" height="460" fill="#F7F5F1"/>
 
   <text x="72" y="110" class="title">daily-notion</text>
-  <text x="76" y="152" class="lede">커밋과 대화에서 한 일을 정리해 Notion에 한 일, 할 일, 회고를 짧게 남기는 Claude Code 플러그인</text>
+  <text x="76" y="152" class="lede">커밋과 대화 내용을 바탕으로 Notion에 한 일, 할 일, 회고를 정리하는 Claude Code 플러그인</text>
 
-  <!-- 가져오는 것 -->
-  <text x="72" y="206" class="cap">가져오는 것</text>
+  <!-- 수집 대상 -->
+  <text x="72" y="206" class="cap">수집 대상</text>
   <g>
     <rect x="72" y="220" width="236" height="48" rx="24" fill="#FFFFFF" stroke="#D9D5CC" stroke-width="1.5"/>
     <circle cx="100" cy="236" r="4" fill="none" stroke="#2B2F33" stroke-width="2"/>
@@ -38,18 +38,18 @@
     <text x="132" y="374" class="label">PROGRESS.md</text>
   </g>
 
-  <!-- 가져오는 것 → 정리 -->
+  <!-- 수집 대상 → 정리 -->
   <path d="M308 244 C350 244 352 290 396 302 M308 306 H396 M308 368 C350 368 352 322 396 310" fill="none" stroke="#B9B4A9" stroke-width="2"/>
   <path d="M390 299 L402 306 L390 313" fill="none" stroke="#B9B4A9" stroke-width="2" stroke-linejoin="round"/>
 
   <!-- 정리 -->
-  <text x="412" y="206" class="cap">정리 방법</text>
+  <text x="412" y="206" class="cap">정리 기준</text>
   <rect x="412" y="220" width="300" height="172" rx="16" fill="#FFF6E0" stroke="#E0A526" stroke-width="2"/>
   <path d="M432 240 H460 L449 254 V266 L443 262 V254 Z" fill="none" stroke="#B57F0C" stroke-width="2.5" stroke-linejoin="round"/>
-  <text x="472" y="258" class="head">중요한 일만 남깁니다</text>
-  <text x="436" y="298" class="body">같은 목적의 커밋은 한 줄로 합칩니다</text>
-  <text x="436" y="328" class="body">머지, 서식, 오타 커밋은 뺍니다</text>
-  <text x="436" y="358" class="body">커밋한 작업만 완료로 적습니다</text>
+  <text x="472" y="258" class="head">중요한 일만 작성합니다</text>
+  <text x="436" y="298" class="body">같은 목적의 커밋은 하나로 정리합니다</text>
+  <text x="436" y="328" class="body">머지, 서식, 오타 수정 커밋은 제외합니다</text>
+  <text x="436" y="358" class="body">커밋된 작업만 완료로 표시합니다</text>
 
   <!-- 정리 → Notion -->
   <path d="M712 306 H786" fill="none" stroke="#B9B4A9" stroke-width="2"/>
@@ -79,6 +79,6 @@
   <!-- 다음 날로 돌아오는 흐름 -->
   <path d="M1007 392 V428 H190 V392" fill="none" stroke="#B9B4A9" stroke-width="2" stroke-dasharray="6 6"/>
   <path d="M182 402 L190 390 L198 402" fill="none" stroke="#B9B4A9" stroke-width="2" stroke-linejoin="round"/>
-  <rect x="436" y="416" width="408" height="26" fill="#F7F5F1"/>
-  <text x="640" y="434" class="note" text-anchor="middle">내일 할 일은 다음 날 '오늘 할 일' 목록으로 이어집니다</text>
+  <rect x="486" y="416" width="308" height="26" fill="#F7F5F1"/>
+  <text x="640" y="434" class="note" text-anchor="middle">내일 할 일은 다음 날 '오늘 할 일'에 표시됩니다</text>
 </svg>

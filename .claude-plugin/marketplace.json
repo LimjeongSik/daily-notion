@@ -13,7 +13,7 @@
       "name": "daily-notion",
       "source": "./plugins/daily-notion",
       "description": "작업 내용을 git 커밋·GitHub PR·대화에서 모아 점검하고, 한국어를 다듬어 Notion에 프로젝트별 한 일·할 일·KPT 회고를 간결하게 기록 (지난 기간 채우기 지원)",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "category": "productivity",
       "keywords": [
         "notion",
