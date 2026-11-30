@@ -1,11 +1,14 @@
 {
-  "workspace_page": "https://app.notion.com/p/4281442e6aa281cca979c63465f4d106",
+  "workspace_page": null,
   "data_sources": {
-    "projects": "collection://9724fbee-3415-421c-b5bf-f2b92c95faa2",
-    "todos": "collection://4281442e-6aa2-81a1-9344-000b14580d74",
-    "logs": "collection://4281442e-6aa2-818d-94c5-000bde318558"
+    "projects": null,
+    "todos": null,
+    "logs": null
   },
-  "template_page": "https://app.notion.com/p/4281442e6aa28143ac20ea6c0a84278d",
+  "template_page": null,
+  "timezone": null,
+  "author_emails": [],
+  "ko_review": "always",
   "limits": {
     "done": 5,
     "keep": 2,
