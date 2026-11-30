@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-labelledby="title desc">
+  <title id="title">daily-notion</title>
+  <desc id="desc">git 커밋과 GitHub PR, 대화 맥락, PROGRESS.md를 모아 점검한 뒤 Notion 데일리 로그에 오늘 한 일, KPT 회고, 내일 할 일을 남기고, 내일 할 일은 다음 날의 할 일로 돌아오는 흐름</desc>
+  <style>
+    text { font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif; fill: #2B2F33; }
+    .title { font-size: 72px; font-weight: 800; letter-spacing: -2px; }
+    .lede { font-size: 22px; font-weight: 500; fill: #55595E; }
+    .label { font-size: 18px; font-weight: 600; }
+    .head { font-size: 20px; font-weight: 700; }
+    .body { font-size: 16px; font-weight: 500; fill: #55595E; }
+    .mono { font-family: "SF Mono", "JetBrains Mono", Menlo, monospace; font-size: 15px; font-weight: 500; fill: #55595E; }
+    .note { font-size: 15px; font-weight: 500; fill: #85898E; }
+    .cap { font-size: 13px; font-weight: 700; letter-spacing: 1.5px; fill: #85898E; }
+  </style>
+
+  <rect width="1280" height="460" fill="#F7F5F1"/>
+
+  <text x="72" y="110" class="title">daily-notion</text>
+  <text x="76" y="152" class="lede">오늘 한 일을 점검해 Notion에 한 일 · 할 일 · 회고를 간결하게 남기는 Claude Code 플러그인</text>
+
+  <!-- 재료 -->
+  <text x="72" y="206" class="cap">재료</text>
+  <g>
+    <rect x="72" y="220" width="236" height="48" rx="24" fill="#FFFFFF" stroke="#D9D5CC" stroke-width="1.5"/>
+    <circle cx="100" cy="236" r="4" fill="none" stroke="#2B2F33" stroke-width="2"/>
+    <circle cx="100" cy="254" r="4" fill="none" stroke="#2B2F33" stroke-width="2"/>
+    <circle cx="114" cy="240" r="4" fill="none" stroke="#2B2F33" stroke-width="2"/>
+    <path d="M100 240 V250 M114 244 C114 250 104 248 102 251" fill="none" stroke="#2B2F33" stroke-width="2"/>
+    <text x="132" y="250" class="label">커밋 · GitHub PR</text>
+
+    <rect x="72" y="282" width="236" height="48" rx="24" fill="#FFFFFF" stroke="#D9D5CC" stroke-width="1.5"/>
+    <path d="M92 296 H116 A4 4 0 0 1 120 300 V312 A4 4 0 0 1 116 316 H102 L96 321 V316 H92 A4 4 0 0 1 88 312 V300 A4 4 0 0 1 92 296 Z" fill="none" stroke="#2B2F33" stroke-width="2" stroke-linejoin="round"/>
+    <text x="132" y="312" class="label">대화 맥락</text>
+
+    <rect x="72" y="344" width="236" height="48" rx="24" fill="#FFFFFF" stroke="#D9D5CC" stroke-width="1.5"/>
+    <path d="M93 356 H107 L114 363 V380 H93 Z M107 356 V363 H114" fill="none" stroke="#2B2F33" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M97 369 H110 M97 374 H106" stroke="#2B2F33" stroke-width="2"/>
+    <text x="132" y="374" class="label">PROGRESS.md</text>
+  </g>
+
+  <!-- 재료 → 점검 -->
+  <path d="M308 244 C350 244 352 290 396 302 M308 306 H396 M308 368 C350 368 352 322 396 310" fill="none" stroke="#B9B4A9" stroke-width="2"/>
+  <path d="M390 299 L402 306 L390 313" fill="none" stroke="#B9B4A9" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- 점검 -->
+  <text x="412" y="206" class="cap">점검</text>
+  <rect x="412" y="220" width="300" height="172" rx="16" fill="#FFF6E0" stroke="#E0A526" stroke-width="2"/>
+  <path d="M432 240 H460 L449 254 V266 L443 262 V254 Z" fill="none" stroke="#B57F0C" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="472" y="258" class="head">묶고 · 거르고 · 맞춘다</text>
+  <text x="436" y="298" class="body">같은 목적의 커밋은 결과 한 줄로</text>
+  <text x="436" y="328" class="body">머지 · lint · 오타 · 버전 커밋은 제외</text>
+  <text x="436" y="358" class="body">커밋된 것만 완료, 나머지는 진행 중</text>
+
+  <!-- 점검 → Notion -->
+  <path d="M712 306 H786" fill="none" stroke="#B9B4A9" stroke-width="2"/>
+  <path d="M780 299 L792 306 L780 313" fill="none" stroke="#B9B4A9" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Notion 로그 -->
+  <text x="806" y="206" class="cap">NOTION 데일리 로그</text>
+  <rect x="806" y="220" width="402" height="172" rx="16" fill="#FFFFFF" stroke="#2B2F33" stroke-width="2"/>
+  <text x="830" y="254" class="mono">YYYY-MM-DD · 프로젝트</text>
+  <path d="M830 268 H1184" stroke="#ECE9E2" stroke-width="1.5"/>
+
+  <rect x="830" y="284" width="18" height="18" rx="4" fill="#2F6FDB"/>
+  <path d="M834 293 L838 297 L844 289" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="860" y="299" class="label">오늘 한 일</text>
+  <text x="1184" y="299" class="note" text-anchor="end">최대 5</text>
+
+  <circle cx="836" cy="331" r="6" fill="#3E9B5F"/>
+  <circle cx="850" cy="331" r="6" fill="#D9534F"/>
+  <circle cx="864" cy="331" r="6" fill="#3B7DD8"/>
+  <text x="880" y="337" class="label">Keep · Problem · Try</text>
+  <text x="1184" y="337" class="note" text-anchor="end">각 2</text>
+
+  <path d="M830 369 H846 M840 363 L847 369 L840 375" fill="none" stroke="#2B2F33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="860" y="375" class="label">내일 할 일</text>
+  <text x="1184" y="375" class="note" text-anchor="end">최대 3 → 할 일 DB</text>
+
+  <!-- 다음 날로 돌아오는 흐름 -->
+  <path d="M1007 392 V428 H190 V392" fill="none" stroke="#B9B4A9" stroke-width="2" stroke-dasharray="6 6"/>
+  <path d="M182 402 L190 390 L198 402" fill="none" stroke="#B9B4A9" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="452" y="416" width="376" height="26" fill="#F7F5F1"/>
+  <text x="640" y="434" class="note" text-anchor="middle">내일 할 일은 다음 날 아침의 '오늘 할 일'로 돌아온다</text>
+</svg>

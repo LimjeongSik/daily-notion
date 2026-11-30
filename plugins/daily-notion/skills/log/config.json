@@ -1,0 +1,17 @@
+{
+  "workspace_page": "https://app.notion.com/p/4281442e6aa281cca979c63465f4d106",
+  "data_sources": {
+    "projects": "collection://9724fbee-3415-421c-b5bf-f2b92c95faa2",
+    "todos": "collection://4281442e-6aa2-81a1-9344-000b14580d74",
+    "logs": "collection://4281442e-6aa2-818d-94c5-000bde318558"
+  },
+  "template_page": "https://app.notion.com/p/4281442e6aa28143ac20ea6c0a84278d",
+  "limits": {
+    "done": 5,
+    "keep": 2,
+    "problem": 2,
+    "try": 2,
+    "learned": 2,
+    "next": 3
+  }
+}

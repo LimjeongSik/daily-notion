@@ -1,0 +1,6 @@
+# prefs 플러그인 학습 파일
+/learn/
+
+# 로컬 설정
+/.claude/
+.DS_Store
