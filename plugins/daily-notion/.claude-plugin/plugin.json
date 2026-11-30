@@ -1,6 +1,6 @@
 {
   "name": "daily-notion",
-  "version": "0.3.2",
+  "version": "0.4.0",
   "description": "작업 내용을 git과 대화에서 모아 점검하고, Notion Daylog에 프로젝트별 한 일·할 일·KPT 회고를 간결하게 기록",
   "author": {
     "name": "LimjeongSik",
